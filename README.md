@@ -4,7 +4,7 @@
 - Name: Nsuku Shipalana
 - Student Number: ST10516027
 - Module: PROG5121
-
+- Assessment type : Formative 1 - Chat App
 ---
 
 ## Project Information

@@ -74,4 +74,4 @@ If not then it shoudld print out a messsage that tells them thtat either their p
 
 After testing all that you must run tests to see if our programme is running and passes all the tests.
 
-Mine passed 7 and 4 tests failed obtaining 63%.
+The test results are supposed to be 100% to ensure that the system or the chatapp runs smoothly

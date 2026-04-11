@@ -44,7 +44,7 @@ If the user has enetered everything correctly, and everything is correctly valid
 ---
 
 ### Registration section
-This is where the user is goign to register using their username,password and their South African cellphone number.
+This is where the user is going to register using their username, password and their South African cellphone number.
 
 The system will respond in relation to the validation of the information that they have entered. If the information is valid or correct, the system will register them if not, the system will NOT register the user.
 

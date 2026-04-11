@@ -14,6 +14,8 @@ Login.java focuses only on the login details of the user.
 
 MainApp.java focuses on the registration and login processes or sections that the user has to enter their details on.
 
+LoginTest.java focuses on testing if the details of the user are matching or not. The details must be true or match so that the user can be able to login and be registered on the app.
+
 
 ---
 

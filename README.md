@@ -9,7 +9,11 @@
 
 ## Project Information
 I have 3 classes which are Login.java, MainApp.java and LoginTest.java.
-Login.java focuses only on the login details of the user
+
+Login.java focuses only on the login details of the user.
+
+MainApp.java focuses on the registration and login processes or sections that the user has to enter their details on.
+
 
 ---
 

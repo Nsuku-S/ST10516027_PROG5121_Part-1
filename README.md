@@ -9,6 +9,7 @@
 
 ## Project Information
 I have 3 classes which are Login.java, MainApp.java and LoginTest.java.
+Login.java focuses only on the login details of the user
 
 ---
 

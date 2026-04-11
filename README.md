@@ -33,7 +33,7 @@ This is where the user has to input their cellphone.
 
 The cellphone has to consist of NO MORE than 13 digits.
 
-The cellphone number must start or contain the South African international code (e.g +27...)
+The cellphone number must start with or contain the South African international code (e.g +27...)
 
 
 ### Return login status
